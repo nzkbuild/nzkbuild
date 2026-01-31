@@ -14,10 +14,6 @@
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-## 📊 GitHub Stats
-
-![nzkbuild's GitHub stats](https://github-readme-stats.vercel.app/api?username=nzkbuild&show_icons=true&theme=tokyonight)
-
 ---
 
 *Learning, building, shipping* ✨
