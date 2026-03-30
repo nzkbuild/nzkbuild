@@ -1,6 +1,6 @@
 # Hey, I'm Bell 👋
 
-> Just a little young adult trying to understand tech and code
+> Just a young adult trying to understand tech and code
 
 ## 🚀 What I'm Building
 
